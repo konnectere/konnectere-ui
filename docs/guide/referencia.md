@@ -1,6 +1,6 @@
 # Referencia de API: `@konnectere/ui`
 
-Referencia de cada export público de `src/index.ts` del paquete `@josepanz/konnectere-ui` (versión **1.1.0**, según `package.json`), consumido en el código como `@konnectere/ui` mediante el alias npm (ver [implementacion.md](./implementacion.md)).
+Referencia de cada export público de `src/index.ts` del paquete `@konnectere/konnectere-ui` (versión **1.1.0**, según `package.json`), consumido en el código como `@konnectere/ui` mediante el alias npm (ver [implementacion.md](./implementacion.md)).
 
 Convenciones de esta referencia:
 

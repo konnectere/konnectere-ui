@@ -2,27 +2,27 @@
 
 > Guía técnica (referencia, implementación, troubleshooting y diagramas): [docs/guide/README.md](docs/guide/README.md)
 
-[![CI](https://github.com/josepanz/konnectere-ui/actions/workflows/ci.yml/badge.svg)](https://github.com/josepanz/konnectere-ui/actions/workflows/ci.yml)
-[![Release](https://github.com/josepanz/konnectere-ui/actions/workflows/release.yml/badge.svg)](https://github.com/josepanz/konnectere-ui/actions/workflows/release.yml)
+[![CI](https://github.com/konnectere/konnectere-ui/actions/workflows/ci.yml/badge.svg)](https://github.com/konnectere/konnectere-ui/actions/workflows/ci.yml)
+[![Release](https://github.com/konnectere/konnectere-ui/actions/workflows/release.yml/badge.svg)](https://github.com/konnectere/konnectere-ui/actions/workflows/release.yml)
 ![node](https://img.shields.io/badge/node-%3E%3D24-339933)
 ![license](https://img.shields.io/badge/license-MIT-blue)
 
 > **English (short):** configurable design system (React 19, Tailwind CSS 4, Radix) for the Konnectere micro-frontend
 > platform: swappable brands, light/dark theming, an icon registry keyed by `NavItem.icon`, form/data-table helpers and
 > the layout primitives the shell consumes. Private package published to GitHub Packages as
-> `@josepanz/konnectere-ui` and consumed through the pnpm alias `@konnectere/ui`.
+> `@konnectere/konnectere-ui` and consumed through the pnpm alias `@konnectere/ui`.
 
 Design system de **Konnectere**. Todo lo visual del ecosistema sale de aquí: los MFEs y el shell no definen
 colores ni componentes base propios. Marcas intercambiables, modo claro/oscuro, accesibilidad (Radix) y tokens CSS.
 
 ## Instalación
 
-Paquete **privado** (GitHub Packages). Ver [ADR 0006](https://github.com/josepanz/konnectere-platform/blob/master/docs/adr/0006-scope-npm-alias.md).
+Paquete **privado** (GitHub Packages). Ver [ADR 0006](https://github.com/konnectere/konnectere-platform/blob/master/docs/adr/0006-scope-npm-alias.md).
 
 `.npmrc` del consumidor:
 
 ```ini
-@josepanz:registry=https://npm.pkg.github.com
+@konnectere:registry=https://npm.pkg.github.com
 ```
 
 Credencial en `~/.npmrc` (token con `read:packages`; pnpm 12 ignora tokens con `${VAR}` en `.npmrc` de proyecto):
@@ -36,7 +36,7 @@ Credencial en `~/.npmrc` (token con `read:packages`; pnpm 12 ignora tokens con `
 ```json
 {
   "dependencies": {
-    "@konnectere/ui": "npm:@josepanz/konnectere-ui@^1.0.0",
+    "@konnectere/ui": "npm:@konnectere/konnectere-ui@^1.0.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
     "react-hook-form": "^7.60.0",
@@ -268,7 +268,7 @@ Entorno local con GitHub Packages: `env "npm_config_//npm.pkg.github.com/:_authT
 
 ## Ecosistema
 
-Mapa completo de repos (tipo, puerto y paquete): [README de konnectere-platform](https://github.com/josepanz/konnectere-platform#mapa-del-ecosistema).
+Mapa completo de repos (tipo, puerto y paquete): [README de konnectere-platform](https://github.com/konnectere/konnectere-platform#mapa-del-ecosistema).
 
 Arquitectura: [ARCHITECTURE.md](./ARCHITECTURE.md). Contribuir: [CONTRIBUTING.md](./CONTRIBUTING.md).
 

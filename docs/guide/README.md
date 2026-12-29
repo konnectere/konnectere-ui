@@ -2,8 +2,8 @@
 
 Documentación técnica del design system de konnectere: componentes React 19 con Tailwind 4, tema por marcas y tokens CSS, para usar desde el shell y los micro frontends (MFE) del ecosistema.
 
-- **Paquete:** `@josepanz/konnectere-ui`, versión **1.1.0** (según `package.json` del repo `konnectere-ui`).
-- **Alias de importación en el código:** `@konnectere/ui`, mediante `npm:@josepanz/konnectere-ui@^1.1.0`.
+- **Paquete:** `@konnectere/konnectere-ui`, versión **1.1.0** (según `package.json` del repo `konnectere-ui`).
+- **Alias de importación en el código:** `@konnectere/ui`, mediante `npm:@konnectere/konnectere-ui@^1.1.0`.
 - **Peers:** `react` y `react-dom` (19.2), `react-hook-form` (7.60) y `@tanstack/react-table` (9.3).
 - **Idioma:** la UI está en español por defecto (voseo rioplatense en algunos textos) y trae `en`; ver [i18n-marca.md](./i18n-marca.md).
 

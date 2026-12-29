@@ -31,7 +31,7 @@ cache:
 .setup:
   before_script:
     - corepack enable
-    - printf '@josepanz:registry=https://npm.pkg.github.com\n//npm.pkg.github.com/:_authToken=%s\n' "$NODE_AUTH_TOKEN" > "$HOME/.npmrc"
+    - printf '@konnectere:registry=https://npm.pkg.github.com\n//npm.pkg.github.com/:_authToken=%s\n' "$NODE_AUTH_TOKEN" > "$HOME/.npmrc"
     - pnpm install --frozen-lockfile
 
 lint:

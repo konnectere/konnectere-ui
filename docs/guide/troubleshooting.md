@@ -68,7 +68,7 @@ El paquete no tiene `console.warn` ni `console.error` en `src/`: los fallos de r
 
 Estos no están en `src/`. Se listan porque el síntoma es habitual.
 
-- **Fallo de instalación (HTTP 401, 403 o 404 contra el registry).** Falta el mapeo del scope `@josepanz` o el token no tiene `read:packages`. Revisar [implementacion.md §1](./implementacion.md#1-configurar-el-registro-privado-npmrc). El token no se escribe en el `.npmrc` del proyecto.
+- **Fallo de instalación (HTTP 401, 403 o 404 contra el registry).** Falta el mapeo del scope `@konnectere` o el token no tiene `read:packages`. Revisar [implementacion.md §1](./implementacion.md#1-configurar-el-registro-privado-npmrc). El token no se escribe en el `.npmrc` del proyecto.
 - **Peer dependencies no instaladas.** pnpm avisa si faltan `react`, `react-dom`, `react-hook-form` o `@tanstack/react-table` en las versiones del rango. Instalarlos según [implementacion.md §2](./implementacion.md#2-instalar-el-paquete-con-el-alias).
 - **Error de Node al cargar el paquete desde CommonJS** (`require()` de un módulo ESM). El paquete es sólo ESM (`package.json` `"type": "module"`). Usar `import` o migrar el consumidor a ESM.
 - **Aviso de versión de Node.** El paquete declara `engines.node >=24`. Usar Node 24 o superior.
