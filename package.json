@@ -1,5 +1,5 @@
 {
-  "name": "@josepanz/konnectere-ui",
+  "name": "@konnectere/konnectere-ui",
   "version": "1.1.0",
   "description": "konnectere: design system configurable (Tailwind 4, React 19) para la plataforma de micro frontends",
   "license": "MIT",
@@ -35,7 +35,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/josepanz/konnectere-ui.git"
+    "url": "git+https://github.com/konnectere/konnectere-ui.git"
   },
   "scripts": {
     "dev": "storybook dev -p 6006",
@@ -74,10 +74,10 @@
   "devDependencies": {
     "@commitlint/cli": "21.3.0",
     "@hookform/resolvers": "7.0.14",
-    "@konnectere/commitlint-config": "npm:@josepanz/konnectere-commitlint-config@^1.5.0",
-    "@konnectere/eslint-config": "npm:@josepanz/konnectere-eslint-config@^1.5.0",
-    "@konnectere/prettier-config": "npm:@josepanz/konnectere-prettier-config@^1.5.0",
-    "@konnectere/tsconfig": "npm:@josepanz/konnectere-tsconfig@^1.5.0",
+    "@konnectere/commitlint-config": "npm:@konnectere/konnectere-commitlint-config@^1.5.0",
+    "@konnectere/eslint-config": "npm:@konnectere/konnectere-eslint-config@^1.5.0",
+    "@konnectere/prettier-config": "npm:@konnectere/konnectere-prettier-config@^1.5.0",
+    "@konnectere/tsconfig": "npm:@konnectere/konnectere-tsconfig@^1.5.0",
     "@semantic-release/changelog": "^7.0.0",
     "@semantic-release/exec": "^7.1.0",
     "@semantic-release/git": "^11.0.1",
