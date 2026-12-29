@@ -14,12 +14,12 @@ Guía paso a paso para instalar el paquete en una aplicación nueva (shell o MFE
 
 ## 1. Configurar el registro privado (`.npmrc`)
 
-El paquete publicado se llama `@josepanz/konnectere-ui` y está en GitHub Packages. El código lo importa como `@konnectere/ui` mediante un **alias** de npm (ADR 0006 del repo de plataforma, citado en el README del repo `konnectere-ui`).
+El paquete publicado se llama `@konnectere/konnectere-ui` y está en GitHub Packages. El código lo importa como `@konnectere/ui` mediante un **alias** de npm (ADR 0006 del repo de plataforma, citado en el README del repo `konnectere-ui`).
 
 En el `.npmrc` **del proyecto** agregá el mapeo del scope:
 
 ```ini
-@josepanz:registry=https://registry.example.com
+@konnectere:registry=https://registry.example.com
 ```
 
 El token **no** va en el `.npmrc` del proyecto. Según el README del repo, pnpm 12 ignora tokens con `${VAR}` en el `.npmrc` de proyecto. Guardalo en el `.npmrc` de usuario con la clave `//registry.example.com/:_authToken` (token con permiso `read:packages`). El valor no se documenta aquí ni se escribe en el repo.
@@ -31,7 +31,7 @@ En CI, el `.npmrc` del repo `konnectere-ui` referencia la variable de entorno `N
 Comando (pnpm):
 
 ```bash
-pnpm add "@konnectere/ui@npm:@josepanz/konnectere-ui@^1.1.0" react@^19.2.0 react-dom@^19.2.0 react-hook-form@^7.60.0 @tanstack/react-table@^9.3.0
+pnpm add "@konnectere/ui@npm:@konnectere/konnectere-ui@^1.1.0" react@^19.2.0 react-dom@^19.2.0 react-hook-form@^7.60.0 @tanstack/react-table@^9.3.0
 ```
 
 Entrada equivalente en `package.json`:
@@ -39,7 +39,7 @@ Entrada equivalente en `package.json`:
 ```json
 {
   "dependencies": {
-    "@konnectere/ui": "npm:@josepanz/konnectere-ui@^1.1.0",
+    "@konnectere/ui": "npm:@konnectere/konnectere-ui@^1.1.0",
     "@tanstack/react-table": "^9.3.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
@@ -52,8 +52,8 @@ El patrón de alias es el mismo que usan los repos del ecosistema para sus herra
 
 ```json
 "devDependencies": {
-  "@konnectere/eslint-config": "npm:@josepanz/konnectere-eslint-config@^1.5.0",
-  "@konnectere/tsconfig": "npm:@josepanz/konnectere-tsconfig@^1.5.0"
+  "@konnectere/eslint-config": "npm:@konnectere/konnectere-eslint-config@^1.5.0",
+  "@konnectere/tsconfig": "npm:@konnectere/konnectere-tsconfig@^1.5.0"
 }
 ```
 
